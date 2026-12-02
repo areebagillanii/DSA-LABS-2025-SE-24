@@ -16,6 +16,8 @@ Time: O(n). Storage: fixed array of 100 integers, O(1) relative to input size.
 
 TASK 2,3,4,5⁠
 Tasks Included
+
+
 Task 2 -- Insertion in an Array
 Insertion means adding a new element to an array at a specified
 position.
@@ -27,7 +29,11 @@ by one.
 
 Important: Check that the array has available capacity and that the
 position is valid.
+
+
+
 Task 3 -- Deletion from an Array
+
 Deletion means removing an element from an array.
 
 How it works (deletion by position): 1. Read the array elements. 2.
@@ -36,7 +42,11 @@ elements one position to the left. 4. Decrease the array size by one.
 
 Deletion by value first searches for the required value, then removes it
 by shifting the remaining elements.
+
+
 Task 4 -- Linear Search
+
+
 Linear Search checks array elements one by one until the required value
 is found or the array ends.
 
@@ -47,6 +57,8 @@ index. 4. If no match is found, display a not-found message.
 Time Complexity: - Best case: O(1) - Worst case: O(n)
 
 Linear Search works on both sorted and unsorted arrays.
+
+
 Task 5 -- Binary Search
 Binary Search finds a value by repeatedly dividing the search range into
 two halves.
